@@ -172,7 +172,7 @@ Her kaydı yukarıdaki tablolara işle, sonra buradan sil. "tema dosyası yok"
 yazan kayıtlar (CI, kurulum, Pages) çoğunlukla mcloudfast'ı ilgilendirmez.
 Spicetify'a özgü olanlar (`hashed class`, `Spicetify bindings`) da öyle.
 
-<!-- mcloud-sync:start since=2026-12-11T21:06:12Z -->
+<!-- mcloud-sync:start since=2026-12-12T19:52:16Z -->
 - 2026-11-06 · [PR #164](https://github.com/mcloudHQ/mcloud/pull/164): Home: every card's text starts level under the artwork, one-line titles (#163) (STATUS.md değişti)
 - 2026-11-06 · [Issue #163](https://github.com/mcloudHQ/mcloud/issues/163): Inconsistent spacing and text alignment on homepage cards
 - 2026-11-06 · [PR #166](https://github.com/mcloudHQ/mcloud/pull/166): Artist and search shelves: the arrows show on hover, as circles of Home's glass (#165) (STATUS.md değişti)
@@ -273,4 +273,5 @@ Spicetify'a özgü olanlar (`hashed class`, `Spicetify bindings`) da öyle.
 - 2026-12-11 · [PR #255](https://github.com/mcloudHQ/mcloud/pull/255): Artwork can open Spicy Lyrics' Cinema View instead of full screen (#254)
 - 2026-12-11 · [Issue #254](https://github.com/mcloudHQ/mcloud/issues/254): Could you add another setting option so that Cinema View doesn’t enter fullscreen mode by default?
 - 2026-12-11 · [PR #256](https://github.com/mcloudHQ/mcloud/pull/256): README: tour video and a GIF of the floating player (tema dosyası yok)
+- 2026-12-12 · [Issue #257](https://github.com/mcloudHQ/mcloud/issues/257): A bug
 <!-- mcloud-sync:end -->
