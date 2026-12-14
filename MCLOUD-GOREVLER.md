@@ -172,7 +172,7 @@ Her kaydı yukarıdaki tablolara işle, sonra buradan sil. "tema dosyası yok"
 yazan kayıtlar (CI, kurulum, Pages) çoğunlukla mcloudfast'ı ilgilendirmez.
 Spicetify'a özgü olanlar (`hashed class`, `Spicetify bindings`) da öyle.
 
-<!-- mcloud-sync:start since=2026-12-12T19:52:16Z -->
+<!-- mcloud-sync:start since=2026-12-14T21:54:23Z -->
 - 2026-11-06 · [PR #164](https://github.com/mcloudHQ/mcloud/pull/164): Home: every card's text starts level under the artwork, one-line titles (#163) (STATUS.md değişti)
 - 2026-11-06 · [Issue #163](https://github.com/mcloudHQ/mcloud/issues/163): Inconsistent spacing and text alignment on homepage cards
 - 2026-11-06 · [PR #166](https://github.com/mcloudHQ/mcloud/pull/166): Artist and search shelves: the arrows show on hover, as circles of Home's glass (#165) (STATUS.md değişti)
@@ -274,4 +274,8 @@ Spicetify'a özgü olanlar (`hashed class`, `Spicetify bindings`) da öyle.
 - 2026-12-11 · [Issue #254](https://github.com/mcloudHQ/mcloud/issues/254): Could you add another setting option so that Cinema View doesn’t enter fullscreen mode by default?
 - 2026-12-11 · [PR #256](https://github.com/mcloudHQ/mcloud/pull/256): README: tour video and a GIF of the floating player (tema dosyası yok)
 - 2026-12-12 · [Issue #257](https://github.com/mcloudHQ/mcloud/issues/257): A bug
+- 2026-12-14 · [PR #258](https://github.com/mcloudHQ/mcloud/pull/258): Spotify menus: find them by role, not by where they mount
+- 2026-12-14 · [PR #259](https://github.com/mcloudHQ/mcloud/pull/259): Photoless artist circles: no white dots on the edge
+- 2026-12-14 · [PR #260](https://github.com/mcloudHQ/mcloud/pull/260): Podcasts: video in Now Playing, Apple Podcasts pages and controls, transcripts
+- 2026-12-14 · [PR #261](https://github.com/mcloudHQ/mcloud/pull/261): Version 2.10
 <!-- mcloud-sync:end -->
