@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/images/logo.svg" alt="mcloudfast" width="96" height="96">
+  <img src="docs/assets/images/mcloud-logo.jpg" alt="mcloud logo" width="96" height="96">
 </p>
 
 <h1 align="center">mcloudfast</h1>
