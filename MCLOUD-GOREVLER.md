@@ -172,7 +172,7 @@ Her kaydı yukarıdaki tablolara işle, sonra buradan sil. "tema dosyası yok"
 yazan kayıtlar (CI, kurulum, Pages) çoğunlukla mcloudfast'ı ilgilendirmez.
 Spicetify'a özgü olanlar (`hashed class`, `Spicetify bindings`) da öyle.
 
-<!-- mcloud-sync:start since=2026-12-14T21:54:23Z -->
+<!-- mcloud-sync:start since=2026-12-17T10:46:05Z -->
 - 2026-11-06 · [PR #164](https://github.com/mcloudHQ/mcloud/pull/164): Home: every card's text starts level under the artwork, one-line titles (#163) (STATUS.md değişti)
 - 2026-11-06 · [Issue #163](https://github.com/mcloudHQ/mcloud/issues/163): Inconsistent spacing and text alignment on homepage cards
 - 2026-11-06 · [PR #166](https://github.com/mcloudHQ/mcloud/pull/166): Artist and search shelves: the arrows show on hover, as circles of Home's glass (#165) (STATUS.md değişti)
@@ -278,4 +278,5 @@ Spicetify'a özgü olanlar (`hashed class`, `Spicetify bindings`) da öyle.
 - 2026-12-14 · [PR #259](https://github.com/mcloudHQ/mcloud/pull/259): Photoless artist circles: no white dots on the edge
 - 2026-12-14 · [PR #260](https://github.com/mcloudHQ/mcloud/pull/260): Podcasts: video in Now Playing, Apple Podcasts pages and controls, transcripts
 - 2026-12-14 · [PR #261](https://github.com/mcloudHQ/mcloud/pull/261): Version 2.10
+- 2026-12-16 · [PR #262](https://github.com/mcloudHQ/mcloud/pull/262): Windows: respect close-to-tray setting on custom close buttons (STATUS.md değişti)
 <!-- mcloud-sync:end -->
