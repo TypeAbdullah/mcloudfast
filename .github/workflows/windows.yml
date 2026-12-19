@@ -1,0 +1,57 @@
+name: Windows EXE
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Honors the repo's pinned toolchain and caches cargo + target/
+      - uses: actions-rust-lang/setup-rust-toolchain@v1
+
+      # CMake, MSVC and LLVM ship on windows-latest; just point bindgen at libclang
+      - name: Set LIBCLANG_PATH
+        shell: pwsh
+        run: echo "LIBCLANG_PATH=C:\Program Files\LLVM\bin" >> $env:GITHUB_ENV
+
+      - name: Build release
+        run: cargo build --release
+
+      # Use this instead if the MilkDrop build gives you trouble:
+      # run: cargo build --release --no-default-features --features soloist-native-audio
+
+      - name: Package
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem target\release\*.exe |
+            Where-Object { $_.Name -notmatch 'build[-_]script' } |
+            Select-Object -First 1
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Copy-Item $exe.FullName dist\
+          Compress-Archive -Path dist\* -DestinationPath mcloudfast-windows-x64.zip
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mcloudfast-windows-x64
+          path: |
+            dist/*.exe
+            mcloudfast-windows-x64.zip
+
+      - name: Attach to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: mcloudfast-windows-x64.zip
